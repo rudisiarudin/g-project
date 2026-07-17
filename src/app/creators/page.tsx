@@ -6,7 +6,7 @@ import { useState } from 'react';
 import { 
   Search, ChevronDown, ChevronUp, LayoutGrid, List, Heart, Eye, Bookmark, 
   BadgeCheck, Play, Send, Check, ShieldCheck, MapPin, Briefcase, Star, Users,
-  Filter
+  Filter, ArrowRight, ChevronLeft, ChevronRight
 } from 'lucide-react';
 
 const DUMMY_CREATORS = [
